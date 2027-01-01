@@ -1,5 +1,5 @@
 {
-    "count": 1546,
+    "count": 1547,
     "entries": [
         {
             "API": "Cat Facts",
@@ -8459,6 +8459,15 @@
             "HTTPS": true,
             "Cors": "unknown",
             "Link": "https://jobdatafeeds.com/job-api",
+            "Category": "Jobs"
+        },
+        {
+            "API": "The Jobs API",
+            "Description": "Build job boards and hiring alerts with international job search by city, role and remote status. Try the daily US demo without a key.",
+            "Auth": "apiKey",
+            "HTTPS": true,
+            "Cors": "unknown",
+            "Link": "https://thejobsapi.com/docs",
             "Category": "Jobs"
         },
         {

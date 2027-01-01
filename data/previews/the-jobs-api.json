@@ -1,0 +1,26 @@
+{
+  "id": "the-jobs-api",
+  "previewType": "list",
+  "sampleResponse": {
+    "items": [
+      {
+        "title": "Dispatcher-Home Services",
+        "secondary": "Bee's Plumbing and Heating · Seattle, WA"
+      },
+      {
+        "title": "Outbound Sales Representative",
+        "secondary": "Intellipet · United States"
+      },
+      {
+        "title": "Loan Advisor (Las Vegas)",
+        "secondary": "Tomo Mortgage · Las Vegas, NV"
+      }
+    ]
+  },
+  "previewConfig": {
+    "title": "The Jobs API",
+    "subtitle": "US demo listings",
+    "itemKey": "title",
+    "secondaryKey": "secondary"
+  }
+}
