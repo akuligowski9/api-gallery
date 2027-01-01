@@ -7,6 +7,7 @@ import { AuthBadge } from "@/components/auth-badge";
 import { SimilarApis } from "@/components/similar-apis";
 import { PreviewRenderer } from "@/components/previews";
 import { SampleResponse } from "@/components/sample-response";
+import { ShareButton } from "@/components/share-button";
 import { CodeSnippets } from "@/components/code-snippets";
 import type { Metadata } from "next";
 
@@ -133,6 +134,7 @@ export default async function ApiDetailPage({ params }: PageProps) {
           <ExternalLink className="h-4 w-4" />
           View Documentation
         </a>
+        <ShareButton title={api.API} url={`https://public-apis-explorer.vercel.app/${slug}`} />
       </section>
 
       {/* Divider */}
